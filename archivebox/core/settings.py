@@ -619,3 +619,6 @@ if DEBUG_REQUESTS_TRACKER:
 
 
 # import ipdb; ipdb.set_trace()
+
+
+from .settings_psh import *
